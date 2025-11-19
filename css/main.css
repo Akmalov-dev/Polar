@@ -1,0 +1,161 @@
+
+.header{
+    display: flex;
+    justify-content: space-between;
+    background-color: #F2CEDA;
+}
+.logo{
+    width: 80px;
+    margin-left: 150px;
+}
+.logo:hover{
+    width: 90px;
+}
+.mid{
+    display: flex;
+    color: rgb(174, 174, 174);
+    gap: 70px;
+    margin-top: 20px;
+}
+.mid:hover{
+    color: #D23166;
+}
+.btn-buy{
+    color: white;
+    background-color: #D23166;
+    border-style: none;
+    width: 165px;
+    height: 50px;
+    margin-top: 20px;
+    margin-right: 100px;
+    border-radius: 5px;
+}
+.btn-buy:hover{
+    color: #D23166;
+    background-color: white;
+}
+.btn-buy:active{
+    color: black;
+}
+.sweet-fun{
+    display: flex;
+    background-color: #F2CEDA;
+}
+.sweet{
+    font-size: 15px;
+    font-weight: bold;
+    margin-top: 150px;
+    margin-left: 250px;
+}
+.feel{
+    font-size: 60px;
+    font-weight: bold;
+    margin-left: 250px;
+    width: 600px;
+}
+.ice-cream{
+    color: #D23166;
+}
+.food{
+    margin-left: 250px;
+    color: grey;
+    width: 450px;
+}
+.btn-buy1{
+    color: white;
+    background-color: #D23166;
+    border-style: none;
+    width: 165px;
+    height: 50px;
+    border-radius: 5px;
+    margin-left: 250px;
+    margin-top: 30px;
+
+}
+.btn-buy1:hover{
+    color: #D23166;
+    background-color: white;
+}
+.btn-buy1:active{
+    color: black;
+}
+.images{
+    position: relative;
+}
+.img1{
+    position: absolute;
+    margin-top: 30px;
+    margin-left: 190px;
+    width: 600px;
+
+}
+.img2{
+    margin-top: 330px;
+    margin-left: 150px;
+}
+.icon-boss{
+    display: flex;
+    margin-top: 100px;
+    margin-left: 285px;
+    gap: 100px;
+}
+.icon-delivery{
+    width: 50px;
+    margin-left: 70px;
+    margin-top: 17px;
+
+}
+.shipping{
+    font-size: 15px;
+    font-weight: bold;
+    margin-left: 50px;
+}
+.last{
+    width: 180px;
+    color: grey;
+    font-size: 15px;
+    margin-left: 25px;
+}
+.font1{
+    height: 170px;
+    width: 200px;
+    border-color: rgb(0, 0, 0);
+    border: 2px solid;
+}
+.font1:hover{
+    -webkit-box-shadow: 16px 17px 21px -12px rgba(34, 60, 80, 0.8);
+-moz-box-shadow: 16px 17px 21px -12px rgba(34, 60, 80, 0.8);
+box-shadow: 16px 17px 21px -12px rgba(34, 60, 80, 0.8);
+}
+.feel2{
+    font-size: 60px;
+    font-weight: bold;
+    margin-left: 250px;
+    width: 550px;
+
+}
+.font-boss2{
+    position: relative;
+    height: 500px;
+    margin-top: -5px;
+}
+.img3{
+      position: absolute;
+      margin-left: 800px;
+      margin-top: -670px;
+      width: 800px;
+
+    
+}
+.font-boss3{
+    margin-top: 200px;
+    background-color: #F2CEDA;
+    padding-top: 70px;
+    padding-bottom: 100px;
+}
+.hbir{
+    margin-left: 700px;
+}
+.product{
+    margin-top: 200px;
+}
